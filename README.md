@@ -18,8 +18,14 @@ Email Me 👉 ✉️ **anikeshbtechcse2029@gmail.com** For Collaboration/Project
 
 
 
+## 🏆 Certifications
 
-
+- [IBM Artificial Intelligence Fundamentals](https://www.credly.com/badges/61b27e5f-3daa-4c18-97b5-e1081cd65544)
+- [Adobe Generative AI Content Creation](https://www.coursera.org/account/accomplishments/verify/DIQYOSZBP3L2)
+- [Adobe Digital Marketing](https://www.coursera.org/account/accomplishments/verify/JQY5RWSWRY06)
+- [Adobe Social Media Content And Strategy](https://www.coursera.org/account/accomplishments/verify/9DVJ023MHYLM)
+- [Yuva AI for All– Certificate of Completion | IndiaAI, Ministry of Electronics and Information Technology (MeitY), Government of India](https://www.coursera.org/account/accomplishments/verify/K1VHOIJDV672)
+- [TCSiON - Introduction to Soft Skill](https://https://www.tcsion.com/LX/vcgrade_categories/download_certificate_pdf.attachment?c_id=introduction-to-soft-skills-batch-03&course_id=66790&file_type=pdf&type=66790)
 
 
 ## 🌐 Socials:
