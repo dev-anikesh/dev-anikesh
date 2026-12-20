@@ -20,7 +20,6 @@ Email Me 👉 ✉️ **anikeshbtechcse2029@gmail.com** For Collaboration/Project
 
 ## 🏆 Certifications
 
-- [ANIKESH Google AI-ML Virtual Internship](https://www.coursera.org/account/accomplishments/verify/JQY5RWSWRY06https://drive.google.com/file/d/1XjJrnVVb_Z76uK1tkqUAR-xUXRu08Kal/view?usp=sharing)
 - [IBM Artificial Intelligence Fundamentals](https://www.credly.com/badges/61b27e5f-3daa-4c18-97b5-e1081cd65544)
 - [Adobe Generative AI Content Creation](https://www.coursera.org/account/accomplishments/verify/DIQYOSZBP3L2)
 - [Adobe Digital Marketing](https://www.coursera.org/account/accomplishments/verify/JQY5RWSWRY06)
